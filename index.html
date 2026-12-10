@@ -20,7 +20,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Ar
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 
-/* HEADER */
 .header{border-bottom:1px solid var(--border);background:rgba(255,255,255,.95);
   position:sticky;top:0;z-index:100;backdrop-filter:saturate(180%) blur(8px)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
@@ -30,9 +29,7 @@ a:hover{text-decoration:underline}
 .nav a{color:var(--muted);font-size:14px;font-weight:500}
 .nav a:hover{color:var(--accent);text-decoration:none}
 
-/* HERO */
-.hero{padding:72px 0 56px;border-bottom:1px solid var(--border);background:
-  linear-gradient(135deg,#f6f8fa 0%,#ffffff 60%)}
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--border);background:linear-gradient(135deg,#f6f8fa 0%,#ffffff 60%)}
 .hero h1{font-size:40px;line-height:1.2;margin-bottom:14px;letter-spacing:-0.02em}
 .hero .subtitle{color:var(--muted);font-size:17px;margin-bottom:28px;max-width:720px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
@@ -43,13 +40,11 @@ a:hover{text-decoration:underline}
 .btn-outline{border:1px solid var(--border);color:var(--text);background:#fff}
 .btn-outline:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 
-/* SECTION */
 .section{padding:64px 0}
 .section-light{background:var(--bg-light)}
 .section h2{font-size:28px;margin-bottom:8px;letter-spacing:-0.01em}
 .section-desc{color:var(--muted);margin-bottom:28px;max-width:760px}
 
-/* CARDS */
 .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:16px}
 .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:22px;transition:.15s}
@@ -57,14 +52,12 @@ a:hover{text-decoration:underline}
 .card h3{font-size:15px;margin-bottom:8px}
 .card p{color:var(--muted);font-size:14px}
 
-/* FILTERS */
 .filters{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
 .filter{padding:7px 16px;border:1px solid var(--border);border-radius:20px;
   background:#fff;font-size:13px;cursor:pointer;transition:.15s;font-weight:500;color:var(--muted)}
 .filter:hover{border-color:var(--accent);color:var(--accent)}
 .filter.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 
-/* GROUPS GRID */
 .groups-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .group-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);
   padding:20px;display:flex;flex-direction:column;transition:.15s}
@@ -84,10 +77,8 @@ a:hover{text-decoration:underline}
 .badge-planned{background:var(--yellow-bg);color:var(--yellow)}
 .badge-pilot{background:var(--blue-bg);color:var(--blue)}
 
-/* TIMELINE */
 .timeline{position:relative;padding-left:28px}
-.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;
-  width:2px;background:var(--border)}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--border)}
 .timeline-item{position:relative;margin-bottom:24px}
 .timeline-item:last-child{margin-bottom:0}
 .timeline-item::before{content:"";position:absolute;left:-28px;top:6px;
@@ -96,36 +87,30 @@ a:hover{text-decoration:underline}
 .timeline-date{font-weight:700;font-size:14px;margin-bottom:4px;color:var(--accent)}
 .timeline-body{font-size:14px;color:var(--muted)}
 
-/* STEPS */
 .steps{display:flex;flex-direction:column;gap:20px;max-width:760px}
 .step{display:flex;gap:18px;align-items:flex-start}
 .step-num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);
-  color:#fff;display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:15px}
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
 .step h3{font-size:15px;margin-bottom:4px}
 .step p{font-size:14px;color:var(--muted)}
 
-/* LAWS */
 .laws-list{list-style:none;display:flex;flex-direction:column;gap:12px;max-width:900px}
 .laws-list li{font-size:14px;padding:14px 16px;background:#fff;
   border:1px solid var(--border);border-radius:var(--radius)}
 .laws-list li a{font-weight:600;display:block;margin-bottom:4px}
 .laws-list li span{color:var(--muted);font-size:13px}
 
-/* NOTE */
 .note{font-size:13px;color:var(--muted);margin-top:20px;
   padding:14px 18px;background:#fff;border-left:3px solid var(--accent);
   border-radius:0 var(--radius) var(--radius) 0}
+.note-warn{border-left-color:#d4a72c;background:#fffdf0}
 
-/* FOOTER */
 .footer{border-top:1px solid var(--border);padding:28px 0;background:var(--bg-light)}
-.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
-  font-size:13px;color:var(--muted)}
+.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted)}
 .footer-links{display:flex;gap:18px;flex-wrap:wrap}
 .footer-links a{color:var(--muted)}
 .footer-links a:hover{color:var(--accent)}
 
-/* RESPONSIVE */
 @media (max-width:768px){
   .hero{padding:48px 0 36px}
   .hero h1{font-size:28px}
@@ -159,7 +144,7 @@ a:hover{text-decoration:underline}
     <h1>Полный список товаров, подлежащих маркировке в Казахстане</h1>
     <p class="subtitle">ИС МПТ · 19 товарных групп · 292 позиции ТН ВЭД · этапы 2026–2029. Перечень утверждён приказом МТИ РК № 199-НҚ (с изм. № 215-НҚ, № 253-ОД). Обновлено 10 декабря 2026.</p>
     <div class="hero-actions">
-      <a href="https://tanba.markirovka.kz/" target="_blank" rel="noopener" class="btn btn-primary">Войти в ИС МПТ</a>
+      <a href="https://markirovka.kz/" target="_blank" rel="noopener" class="btn btn-primary">Портал маркировки</a>
       <a href="#groups" class="btn btn-outline">Смотреть группы</a>
     </div>
   </div>
@@ -170,18 +155,9 @@ a:hover{text-decoration:underline}
     <h2>Как проверить свой товар</h2>
     <p class="section-desc">Проверка идёт по коду ТН ВЭД, а не по названию категории. Внутри одной группы часть позиций маркируется, часть — нет.</p>
     <div class="grid-3">
-      <div class="card">
-        <h3>1. Найдите код ТН ВЭД</h3>
-        <p>Он есть в декларации на товары, сертификате или спецификации поставщика.</p>
-      </div>
-      <div class="card">
-        <h3>2. Сверьте с перечнем</h3>
-        <p>В приказе № 199-НҚ — 292 позиции ТН ВЭД. Если ваш код в перечне, маркировка обязательна.</p>
-      </div>
-      <div class="card">
-        <h3>3. Уточните срок</h3>
-        <p>Дата зависит от группы: у пива, легпрома и смазочных масел разные этапы.</p>
-      </div>
+      <div class="card"><h3>1. Найдите код ТН ВЭД</h3><p>Он есть в декларации на товары, сертификате или спецификации поставщика.</p></div>
+      <div class="card"><h3>2. Сверьте с перечнем</h3><p>В приказе № 199-НҚ — 292 позиции ТН ВЭД. Если ваш код в перечне, маркировка обязательна.</p></div>
+      <div class="card"><h3>3. Уточните срок</h3><p>Дата зависит от группы: у пива, легпрома и смазочных масел разные этапы.</p></div>
     </div>
   </div>
 </section>
@@ -221,7 +197,7 @@ a:hover{text-decoration:underline}
     <h2>Что делать по шагам</h2>
     <p class="section-desc">Порядок действий, если ваш товар попал в перечень.</p>
     <div class="steps">
-      <div class="step"><span class="step-num">1</span><div><h3>Зарегистрироваться в ИС МПТ</h3><p>Портал <a href="https://tanba.markirovka.kz/" target="_blank" rel="noopener">tanba.markirovka.kz</a>. Нужна электронная цифровая подпись (ЭЦП).</p></div></div>
+      <div class="step"><span class="step-num">1</span><div><h3>Зарегистрироваться в ИС МПТ</h3><p>Портал <a href="https://markirovka.kz/" target="_blank" rel="noopener">markirovka.kz</a>. Нужна электронная цифровая подпись (ЭЦП).</p></div></div>
       <div class="step"><span class="step-num">2</span><div><h3>Описать товары в системе</h3><p>Заполнить карточки, указать коды ТН ВЭД и обязательные атрибуты по товарной группе.</p></div></div>
       <div class="step"><span class="step-num">3</span><div><h3>Заказать коды Data Matrix</h3><p>Коды наносятся на упаковку или сам товар. Импортёры — до пересечения границы.</p></div></div>
       <div class="step"><span class="step-num">4</span><div><h3>Настроить кассу и сканеры</h3><p>2D-сканер или мобильная касса, работающая с маркировкой. Проверить передачу кодов при продаже.</p></div></div>
@@ -249,15 +225,49 @@ a:hover{text-decoration:underline}
 <section class="section" id="laws">
   <div class="container">
     <h2>Нормативные документы</h2>
-    <p class="section-desc">Ключевые акты, регулирующие маркировку в Казахстане.</p>
+    <p class="section-desc">Ключевые акты, регулирующие маркировку в Казахстане. Ссылки ведут на поиск в официальной базе «Әділет».</p>
+
+    <p class="note note-warn" style="margin-top:0;margin-bottom:20px">
+      ⚠️ Прямые ссылки на документы в базе «Әділет» периодически меняются при обновлении редакций. Ссылки ниже открывают <strong>результаты поиска по номеру приказа</strong> — оттуда можно перейти к актуальной редакции. Если поиск не нашёл документ, введите номер вручную на <a href="https://adilet.zan.kz/rus" target="_blank" rel="noopener">adilet.zan.kz/rus</a>.
+    </p>
+
     <ul class="laws-list">
-      <li><a href="https://zan.kz/rus/docs/G26TI000199" target="_blank" rel="noopener">Приказ МТИ РК от 26.05.2026 № 199-НҚ</a><span>Перечень товаров, подлежащих маркировке, и даты введения.</span></li>
-      <li><a href="https://zan.kz/rus/docs/G26TI000215" target="_blank" rel="noopener">Приказ МТИ РК от 30.06.2026 № 215-НҚ</a><span>Новая редакция перечня, расширение товарных групп.</span></li>
-      <li><a href="https://zan.kz/rus/docs/G26TI000253" target="_blank" rel="noopener">Приказ МТИ РК от 04.09.2026 № 253-ОД</a><span>Изменения в перечень — 292 позиции ТН ВЭД, 19 групп.</span></li>
-      <li><a href="https://zan.kz/rus/docs/G26TI000192" target="_blank" rel="noopener">Приказ МТИ РК от 21.05.2026 № 192-НҚ</a><span>Критерии отбора товаров для маркировки.</span></li>
-      <li><a href="https://zan.kz/rus/docs/G26TI000152" target="_blank" rel="noopener">Приказ МТИ РК от 31.03.2026 № 152-НҚ</a><span>Технические требования к средствам идентификации (Data Matrix). Введены с 12.07.2026.</span></li>
-      <li><a href="https://tanba.markirovka.kz/" target="_blank" rel="noopener">ИС МПТ</a><span>Информационная система маркировки и прослеживаемости товаров.</span></li>
-      <li><a href="https://tanba.telecom.kz/" target="_blank" rel="noopener">Единый оператор маркировки</a><span>Официальный сайт оператора системы.</span></li>
+      <li>
+        <a href="https://adilet.zan.kz/rus/search/docs?q=199-%D0%9D%D2%9A" target="_blank" rel="noopener">Приказ МТИ РК № 199-НҚ</a>
+        <span>Перечень товаров, подлежащих маркировке, и даты введения. Открыть поиск в базе «Әділет».</span>
+      </li>
+      <li>
+        <a href="https://adilet.zan.kz/rus/search/docs?q=215-%D0%9D%D2%9A" target="_blank" rel="noopener">Приказ МТИ РК № 215-НҚ</a>
+        <span>Новая редакция перечня, расширение товарных групп.</span>
+      </li>
+      <li>
+        <a href="https://adilet.zan.kz/rus/search/docs?q=253-%D0%9E%D0%94" target="_blank" rel="noopener">Приказ МТИ РК № 253-ОД</a>
+        <span>Изменения в перечень — 292 позиции ТН ВЭД, 19 групп.</span>
+      </li>
+      <li>
+        <a href="https://adilet.zan.kz/rus/search/docs?q=192-%D0%9D%D2%9A" target="_blank" rel="noopener">Приказ МТИ РК № 192-НҚ</a>
+        <span>Критерии отбора товаров для маркировки.</span>
+      </li>
+      <li>
+        <a href="https://adilet.zan.kz/rus/search/docs?q=152-%D0%9D%D2%9A" target="_blank" rel="noopener">Приказ МТИ РК № 152-НҚ</a>
+        <span>Технические требования к средствам идентификации (Data Matrix).</span>
+      </li>
+      <li>
+        <a href="https://markirovka.kz/" target="_blank" rel="noopener">ИС МПТ — портал маркировки</a>
+        <span>Информационная система маркировки и прослеживаемости товаров Республики Казахстан.</span>
+      </li>
+      <li>
+        <a href="https://gov.kz/memleket/entities/mti" target="_blank" rel="noopener">Министерство торговли и интеграции РК</a>
+        <span>Официальный сайт министерства — новости, разъяснения, контакты.</span>
+      </li>
+      <li>
+        <a href="https://adilet.zan.kz/rus" target="_blank" rel="noopener">База «Әділет» — adilet.zan.kz</a>
+        <span>Официальная правовая база РК. Поиск по номеру приказа, названию, дате.</span>
+      </li>
+      <li>
+        <a href="https://egov.kz/" target="_blank" rel="noopener">eGov.kz</a>
+        <span>Портал электронного правительства — госуслуги, в том числе в сфере торговли.</span>
+      </li>
     </ul>
   </div>
 </section>
@@ -266,9 +276,10 @@ a:hover{text-decoration:underline}
   <div class="container footer-inner">
     <div>© 2026 · Маркировка товаров в Казахстане · ИС МПТ</div>
     <div class="footer-links">
-      <a href="https://tanba.markirovka.kz/" target="_blank" rel="noopener">ИС МПТ</a>
-      <a href="https://zan.kz/" target="_blank" rel="noopener">Әділет</a>
-      <a href="https://gov.kz/" target="_blank" rel="noopener">Gov.kz</a>
+      <a href="https://markirovka.kz/" target="_blank" rel="noopener">Портал маркировки</a>
+      <a href="https://adilet.zan.kz/rus" target="_blank" rel="noopener">Әділет</a>
+      <a href="https://gov.kz/memleket/entities/mti" target="_blank" rel="noopener">МТИ РК</a>
+      <a href="https://egov.kz/" target="_blank" rel="noopener">eGov.kz</a>
     </div>
   </div>
 </footer>
@@ -297,24 +308,20 @@ const groups = [
    codes:"2106",dates:"с 1 сентября 2026",
    action:"Маркируются только при наличии действующего свидетельства о госрегистрации."},
   {name:"Лёгкая промышленность (этап 1)",status:"active",statusLabel:"Введена",
-   codes:"4203, 4303, 6106, 6201–6206 (отдельные)",
-   dates:"с 1 декабря 2026",
+   codes:"4203, 4303, 6106, 6201–6206 (отдельные)",dates:"с 1 декабря 2026",
    action:"Изделия из кожи и меха, отдельная одежда, бельё, лыжные костюмы."},
   {name:"Ювелирные изделия",status:"active",statusLabel:"Введена",
    codes:"7113, 7114, 7116",dates:"с декабря 2026",
    action:"Проверяйте перечень конкретных кодов ТН ВЭД."},
 
   {name:"Лёгкая промышленность (этап 2)",status:"planned",statusLabel:"Планируется",
-   codes:"6101–6117 (отдельные), 6201–6211 (отдельные)",
-   dates:"с 1 марта 2027",
+   codes:"6101–6117 (отдельные), 6201–6211 (отдельные)",dates:"с 1 марта 2027",
    action:"Верхняя одежда, свитеры, кардиганы, рубашки, блузки, шарфы, галстуки."},
   {name:"Лёгкая промышленность (этап 3)",status:"planned",statusLabel:"Планируется",
-   codes:"6203–6206 (отдельные), 6103–6106 (отдельные)",
-   dates:"с 1 октября 2027",
+   codes:"6203–6206 (отдельные), 6103–6106 (отдельные)",dates:"с 1 октября 2027",
    action:"Костюмы, платья, юбки, брюки, комбинезоны."},
   {name:"Бытовая химия и косметика",status:"planned",statusLabel:"Планируется",
-   codes:"3303–3307, 3401, 3402, 3405",
-   dates:"поэтапно с марта 2027",
+   codes:"3303–3307, 3401, 3402, 3405",dates:"поэтапно с марта 2027",
    action:"Следите за этапами по категориям — мыло, косметика, зубные пасты."},
   {name:"Растительное масло",status:"planned",statusLabel:"Планируется",
    codes:"1507–1515",dates:"с апреля 2027",
@@ -332,8 +339,7 @@ const groups = [
    codes:"3808",dates:"с августа 2028",
    action:"Разделяйте дезинфицирующие средства и косметику."},
   {name:"Продукты питания",status:"planned",statusLabel:"Планируется",
-   codes:"0401–0406, 1601–1602, 1901–1905, 2001–2009 и др.",
-   dates:"поэтапно с сентября 2028 и мая 2029",
+   codes:"0401–0406, 1601–1602, 1901–1905, 2001–2009 и др.",dates:"поэтапно с сентября 2028 и мая 2029",
    action:"Следите за этапами по подгруппам — молочка, консервы, бакалея."},
   {name:"Консервы",status:"planned",statusLabel:"Планируется",
    codes:"1602, 2002, 2005",dates:"с апреля 2029",
